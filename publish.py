@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REPOSITORY = 'TavernPilot/TavernModels'
 INDEX = ROOT / 'index.json'
-FILE = 'networks.safetensors'
+FILE = 'networks.onnx'
 ABOUT = {'description', 'tags', 'training', 'results', 'link'}
 
 
