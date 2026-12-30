@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "name": "ppo-324",
+      "layout": "16d11251473982ca0c164a0c0443bbeaa41b5916fb8ef620104c6ff708ed6aff",
+      "sha256": "0c249f87a4696b8fa2c8f41f5e5ec718b8d2e7a7caa43bbd8930cb5b1bd9eb4b",
+      "size": 35952970,
+      "urls": [
+        "https://github.com/TavernPilot/TavernModels/releases/download/ppo-324/networks.onnx"
+      ],
+      "published": "2026-12-30",
+      "link": "https://github.com/TavernPilot/TavernModels/releases/tag/ppo-324",
+      "description": {
+        "zhCn": "第一个公开的模型。前期最可靠，大约从第 9 回合起变弱；名次还估不准，所以不显示。",
+        "enUs": "The first public model. Most reliable early on and weaker from about round 9. Its guess at the final place is not good enough to be shown."
+      },
+      "tags": [
+        "season15",
+        "solo"
+      ],
+      "training": {
+        "run": "ppo",
+        "round": 324
+      },
+      "results": {
+        "averagePlace": 3.52,
+        "topFour": 0.725
+      }
+    }
+  ]
+}
